@@ -56,10 +56,8 @@
                 <filter name="filter_spare_part" string="Spare Parts"
                         domain="[('is_spare_part', '=', True)]"/>
                 <separator/>
-                <field name="compatibility_ids.equipment_brand_id"
-                       string="Equipment Brand"/>
-                <field name="compatibility_ids.equipment_model_id"
-                       string="Equipment Model"/>
+                <field name="compatibility_ids" string="Equip. Brand/Model"
+                       filter_domain="['|', ('compatibility_ids.equipment_brand_id', 'ilike', self), ('compatibility_ids.equipment_model_id', 'ilike', self)]"/>
             </filter>
         </field>
     </record>
