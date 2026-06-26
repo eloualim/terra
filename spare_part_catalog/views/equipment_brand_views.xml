@@ -52,7 +52,7 @@
     <record id="action_equipment_brand" model="ir.actions.act_window">
         <field name="name">Equipment Brands</field>
         <field name="res_model">equipment.brand</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="search_view_id" ref="view_equipment_brand_search"/>
     </record>
 </odoo>
