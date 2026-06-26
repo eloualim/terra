@@ -1,0 +1,313 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* spare_part_catalog
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-26 12:00:00+0000\n"
+"PO-Revision-Date: 2026-06-26 12:00:00+0000\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr\n"
+
+#. module: spare_part_catalog
+#: model:product.template,inherits
+msgid "Spare Part Catalog"
+msgstr "Catalogue Pièces Détachées"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_piece_brand
+msgid "Spare Part Brand"
+msgstr "Marque de pièce"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_equipment_brand
+msgid "Equipment Brand"
+msgstr "Marque d'équipement"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_equipment_model
+msgid "Equipment Model"
+msgstr "Modèle d'équipement"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_product_compatibility
+msgid "Product Equipment Compatibility"
+msgstr "Compatibilité produit / équipement"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:piece.brand
+msgid "Brand Name"
+msgstr "Nom de la marque"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:piece.brand
+#: model:ir.model.fields,field_description:equipment.brand
+#: model:ir.model.fields,field_description:equipment.model
+msgid "Code"
+msgstr "Code"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:piece.brand
+#: model:ir.model.fields,field_description:equipment.brand
+#: model:ir.model.fields,field_description:equipment.model
+#: model:ir.model.fields,field_description:product.compatibility
+msgid "Active"
+msgstr "Actif"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:equipment.brand
+msgid "Equipment Models"
+msgstr "Modèles d'équipement"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:equipment.model
+#: model:ir.model.fields,field_description:product.compatibility
+msgid "Model Name"
+msgstr "Nom du modèle"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.compatibility
+msgid "Product"
+msgstr "Produit"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.compatibility
+msgid "Version"
+msgstr "Version"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.compatibility
+msgid "Year From"
+msgstr "Année début"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.compatibility
+msgid "Year To"
+msgstr "Année fin"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.compatibility
+msgid "Notes"
+msgstr "Notes"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.template
+msgid "Spare Part Brand"
+msgstr "Marque de la pièce"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.template
+msgid "OEM Reference"
+msgstr "Référence constructeur"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.template
+msgid "Supplier Reference"
+msgstr "Référence fournisseur"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.template
+msgid "Old Reference"
+msgstr "Ancienne référence"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.template
+msgid "Is a Spare Part"
+msgstr "Est une pièce détachée"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.template
+msgid "Equivalent Products"
+msgstr "Produits équivalents"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields,field_description:product.template
+msgid "Equipment Compatibilities"
+msgstr "Compatibilités équipement"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields.help,product.template
+msgid "Brand of the spare part"
+msgstr "Marque de la pièce détachée"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields.help,product.template
+msgid "Original Equipment Manufacturer reference"
+msgstr "Référence du fabricant d'origine"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields.help,product.template
+msgid "Supplier reference code"
+msgstr "Code de référence fournisseur"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields.help,product.template
+msgid "Previous or obsolete reference code"
+msgstr "Code d'ancienne référence ou référence obsolète"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields.help,product.template
+msgid "Check if this product is a spare part"
+msgstr "Cocher si ce produit est une pièce détachée"
+
+#. module: spare_part_catalog
+#: model:ir.model.fields.help,product.template
+msgid "Products that can replace this one"
+msgstr "Produits pouvant remplacer celui-ci"
+
+#. module: spare_part_catalog
+#: code:addons/spare_part_catalog/models/product_template.py:0
+#: model:ir.model.fields.help,product.template
+msgid "A product cannot be equivalent to itself."
+msgstr "Un produit ne peut pas être équivalent à lui-même."
+
+#. module: spare_part_catalog
+#: code:addons/spare_part_catalog/models/product_compatibility.py:0
+msgid "The equipment model \"%s\" does not belong to brand \"%s\"."
+msgstr "Le modèle d'équipement \"%s\" n'appartient pas à la marque \"%s\"."
+
+#. module: spare_part_catalog
+#: code:addons/spare_part_catalog/models/product_compatibility.py:0
+msgid "A compatibility entry for this product with the same equipment brand and model already exists."
+msgstr "Une entrée de compatibilité pour ce produit avec la même marque et le même modèle existe déjà."
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Spare Part"
+msgstr "Pièce détachée"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Spare Parts"
+msgstr "Pièces détachées"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Equip. Brand/Model"
+msgstr "Marque/Modèle équip."
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Spare Part Products"
+msgstr "Produits pièces détachées"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Spare Part Brands"
+msgstr "Marques de pièces"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Equipment Brands"
+msgstr "Marques d'équipements"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Equipment Models"
+msgstr "Modèles d'équipements"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Compatibilities"
+msgstr "Compatibilités"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "By Brand"
+msgstr "Par marque"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Equipment Compatibilities"
+msgstr "Compatibilités équipement"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Equipment Brand"
+msgstr "Marque équipement"
+
+#. module: spare_part_catalog
+#: model:ir.ui.view,arch:spare_part_catalog
+msgid "Equipment Model"
+msgstr "Modèle équipement"
+
+#. module: spare_part_catalog
+#: model:ir.actions.act_window,name:spare_part_catalog.action_piece_brand
+msgid "Spare Part Brands"
+msgstr "Marques de pièces"
+
+#. module: spare_part_catalog
+#: model:ir.actions.act_window,name:spare_part_catalog.action_equipment_brand
+msgid "Equipment Brands"
+msgstr "Marques d'équipements"
+
+#. module: spare_part_catalog
+#: model:ir.actions.act_window,name:spare_part_catalog.action_equipment_model
+msgid "Equipment Models"
+msgstr "Modèles d'équipements"
+
+#. module: spare_part_catalog
+#: model:ir.actions.act_window,name:spare_part_catalog.action_product_compatibility
+msgid "Compatibilities"
+msgstr "Compatibilités"
+
+#. module: spare_part_catalog
+#: model:ir.actions.act_window,name:spare_part_catalog.action_spare_part_products
+msgid "Spare Part Products"
+msgstr "Produits pièces détachées"
+
+#. module: spare_part_catalog
+#: model:ir.ui.menu,name:spare_part_catalog.menu_spare_part_catalog
+msgid "Spare Part Catalog"
+msgstr "Catalogue pièces"
+
+#. module: spare_part_catalog
+#: model:ir.ui.menu,name:spare_part_catalog.menu_spare_part_products
+msgid "Spare Part Products"
+msgstr "Produits pièces détachées"
+
+#. module: spare_part_catalog
+#: model:ir.ui.menu,name:spare_part_catalog.menu_piece_brands
+msgid "Spare Part Brands"
+msgstr "Marques de pièces"
+
+#. module: spare_part_catalog
+#: model:ir.ui.menu,name:spare_part_catalog.menu_equipment_brands
+msgid "Equipment Brands"
+msgstr "Marques d'équipements"
+
+#. module: spare_part_catalog
+#: model:ir.ui.menu,name:spare_part_catalog.menu_equipment_models
+msgid "Equipment Models"
+msgstr "Modèles d'équipements"
+
+#. module: spare_part_catalog
+#: model:ir.ui.menu,name:spare_part_catalog.menu_product_compatibilities
+msgid "Compatibilities"
+msgstr "Compatibilités"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_piece_brand
+msgid "piece.brand"
+msgstr "piece.brand"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_equipment_brand
+msgid "equipment.brand"
+msgstr "equipment.brand"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_equipment_model
+msgid "equipment.model"
+msgstr "equipment.model"
+
+#. module: spare_part_catalog
+#: model:ir.model,name:model_product_compatibility
+msgid "product.compatibility"
+msgstr "product.compatibility"
