@@ -7,8 +7,7 @@
         <field name="arch" type="xml">
             <xpath expr="//notebook/page[@name='sales']" position="after">
                 <page name="spare_part" string="Spare Part"
-                      groups="base.group_user"
-                      attrs="{'invisible': [('is_spare_part', '=', False)]}">
+                      invisible="not is_spare_part">
                     <group name="spare_part_main">
                         <group name="left">
                             <field name="is_spare_part"/>
