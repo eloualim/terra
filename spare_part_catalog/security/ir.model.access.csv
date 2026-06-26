@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_piece_brand_user,piece.brand.user,model_piece_brand,base.group_user,1,1,1,1
+access_equipment_brand_user,equipment.brand.user,model_equipment_brand,base.group_user,1,1,1,1
+access_equipment_model_user,equipment.model.user,model_equipment_model,base.group_user,1,1,1,1
+access_product_compatibility_user,product.compatibility.user,model_product_compatibility,base.group_user,1,1,1,1

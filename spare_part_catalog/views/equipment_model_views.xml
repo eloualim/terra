@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_equipment_model_tree" model="ir.ui.view">
+        <field name="name">equipment.model.tree</field>
+        <field name="model">equipment.model</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="equipment_brand_id"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_equipment_model_form" model="ir.ui.view">
+        <field name="name">equipment.model.form</field>
+        <field name="model">equipment.model</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="code"/>
+                        <field name="equipment_brand_id"/>
+                        <field name="active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_equipment_model_search" model="ir.ui.view">
+        <field name="name">equipment.model.search</field>
+        <field name="model">equipment.model</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="equipment_brand_id"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_equipment_model" model="ir.actions.act_window">
+        <field name="name">Equipment Models</field>
+        <field name="res_model">equipment.model</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_equipment_model_search"/>
+    </record>
+</odoo>

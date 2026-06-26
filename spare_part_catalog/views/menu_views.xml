@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_spare_part_catalog" name="Spare Part Catalog"
+              sequence="90" parent="sale.sale_menu_root"
+              groups="base.group_user"/>
+
+    <menuitem id="menu_spare_part_products" name="Spare Part Products"
+              parent="menu_spare_part_catalog" action="action_spare_part_products"
+              sequence="10"/>
+
+    <menuitem id="menu_piece_brands" name="Spare Part Brands"
+              parent="menu_spare_part_catalog" action="action_piece_brand"
+              sequence="20"/>
+
+    <menuitem id="menu_equipment_brands" name="Equipment Brands"
+              parent="menu_spare_part_catalog" action="action_equipment_brand"
+              sequence="30"/>
+
+    <menuitem id="menu_equipment_models" name="Equipment Models"
+              parent="menu_spare_part_catalog" action="action_equipment_model"
+              sequence="40"/>
+
+    <menuitem id="menu_product_compatibilities" name="Compatibilities"
+              parent="menu_spare_part_catalog" action="action_product_compatibility"
+              sequence="50"/>
+</odoo>

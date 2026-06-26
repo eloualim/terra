@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_product_compatibility_tree" model="ir.ui.view">
+        <field name="name">product.compatibility.tree</field>
+        <field name="model">product.compatibility</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="product_tmpl_id"/>
+                <field name="equipment_brand_id"/>
+                <field name="equipment_model_id"/>
+                <field name="version"/>
+                <field name="year_from"/>
+                <field name="year_to"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_product_compatibility_form" model="ir.ui.view">
+        <field name="name">product.compatibility.form</field>
+        <field name="model">product.compatibility</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="product_tmpl_id"/>
+                        <field name="equipment_brand_id"/>
+                        <field name="equipment_model_id"
+                               domain="[('equipment_brand_id', '=', equipment_brand_id)]"/>
+                        <field name="version"/>
+                    </group>
+                    <group>
+                        <field name="year_from"/>
+                        <field name="year_to"/>
+                        <field name="active"/>
+                    </group>
+                    <group>
+                        <field name="notes" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_product_compatibility_search" model="ir.ui.view">
+        <field name="name">product.compatibility.search</field>
+        <field name="model">product.compatibility</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_tmpl_id"/>
+                <field name="equipment_brand_id"/>
+                <field name="equipment_model_id"/>
+                <separator/>
+                <filter name="group_brand" string="By Brand"
+                        context="{'group_by': 'equipment_brand_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_product_compatibility" model="ir.actions.act_window">
+        <field name="name">Compatibilities</field>
+        <field name="res_model">product.compatibility</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_product_compatibility_search"/>
+    </record>
+</odoo>
