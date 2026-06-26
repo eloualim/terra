@@ -5,7 +5,7 @@
         <field name="model">product.template</field>
         <field name="inherit_id" ref="product.product_template_form_view"/>
         <field name="arch" type="xml">
-            <xpath expr="//notebook/page[@id='sale_elt']" position="after">
+            <xpath expr="//notebook/page[@name='sales']" position="after">
                 <page name="spare_part" string="Spare Part"
                       groups="base.group_user"
                       attrs="{'invisible': [('is_spare_part', '=', False)]}">
