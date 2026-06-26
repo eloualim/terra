@@ -56,10 +56,10 @@
                 <filter name="filter_spare_part" string="Spare Parts"
                         domain="[('is_spare_part', '=', True)]"/>
                 <separator/>
-                <filter name="group_equipment_brand" string="Equipment Brand"
-                        context="{'group_by': 'compatibility_ids.equipment_brand_id'}"/>
-                <filter name="group_equipment_model" string="Equipment Model"
-                        context="{'group_by': 'compatibility_ids.equipment_model_id'}"/>
+                <field name="compatibility_ids.equipment_brand_id"
+                       string="Equipment Brand"/>
+                <field name="compatibility_ids.equipment_model_id"
+                       string="Equipment Model"/>
             </filter>
         </field>
     </record>
